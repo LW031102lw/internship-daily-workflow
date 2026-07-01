@@ -1,0 +1,7 @@
+{
+  "smtp_host": "smtp.qq.com",
+  "smtp_port": 465,
+  "sender_email": "YOUR_EMAIL@qq.com",
+  "auth_code": "YOUR_SMTP_AUTH_CODE",
+  "receiver_email": "YOUR_EMAIL@qq.com"
+}
